@@ -6,22 +6,49 @@
 <title>Jasa Seal Reunion</title>
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;width:100%}
+html,body{margin:0;min-height:100%;width:100%;font-family:Arial, sans-serif}
 body{
   min-height:100vh;
   background:linear-gradient(rgba(16,13,32,.45),rgba(16,13,32,.65)),url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover fixed no-repeat;
   background-color:#100d20;
+  color:#fff;
 }
-@media(max-width:600px){
-  body{
-    background-attachment:scroll;
-    background-position:center top;
-    background-size:100% auto;
-    background-repeat:no-repeat;
-  }
+.topbar{
+  width:100%; min-height:88px; padding:14px 4%;
+  display:flex; align-items:center; justify-content:space-between; gap:24px;
+  background:rgba(15,10,22,.96); border-bottom:1px solid rgba(255,210,112,.35);
+}
+.brand{color:#ffd36e;font-size:clamp(17px,2vw,25px);font-weight:800;letter-spacing:1px;white-space:nowrap}
+.menu{
+  display:grid; grid-template-columns:repeat(4,minmax(125px,1fr));
+  gap:10px; width:min(850px,72%);
+}
+.menu a{
+  min-height:54px; display:flex; align-items:center; justify-content:center;
+  padding:12px 18px; border-radius:12px; text-decoration:none;
+  color:#f7e7c1; background:rgba(255,255,255,.07);
+  border:1px solid rgba(255,211,110,.28); font-weight:700;
+  font-size:16px; white-space:nowrap; transition:.2s ease;
+}
+.menu a:hover,.menu a:focus{background:#d99b35;color:#201323;transform:translateY(-2px)}
+@media(max-width:700px){
+  .topbar{padding:12px;display:block}
+  .brand{text-align:center;margin:2px 0 12px}
+  .menu{width:100%;grid-template-columns:repeat(4,minmax(112px,1fr));gap:7px;overflow-x:auto;padding-bottom:5px}
+  .menu a{min-height:48px;padding:10px 8px;font-size:13px;border-radius:9px}
+  body{background-attachment:scroll;background-position:center top;background-size:auto 100vh;background-repeat:no-repeat}
 }
 </style>
 </head>
 <body>
+<header class="topbar">
+  <div class="brand">★ JASA SEAL REUNION</div>
+  <nav class="menu" aria-label="Menu utama">
+    <a href="#beranda">Beranda</a>
+    <a href="#beli-cegel">Beli Cegel</a>
+    <a href="#jual-cegel">Jual Cegel</a>
+    <a href="#item">Item</a>
+  </nav>
+</header>
 </body>
 </html>

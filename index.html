@@ -3,32 +3,34 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#100b10">
+<meta name="theme-color" content="#160d18">
 <title>Seal Reunion</title>
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;width:100%;background:#101522}
-body{font-family:Arial,Helvetica,sans-serif;overflow-x:hidden}
-.banner{position:relative;width:100%;max-width:2048px;margin:0 auto;line-height:0}
-.banner img{display:block;width:100%;height:auto}
-.hotspot{position:absolute;top:40.5%;height:20%;display:block;border-radius:20px;outline:none}
-.hotspot:focus-visible{outline:3px solid #fff2a8;outline-offset:3px}
-.home{left:25.5%;width:17.2%}
-.buy{left:44.1%;width:17.2%}
-.sell{left:62.4%;width:18.1%}
-.items{left:81.7%;width:13.8%}
+html,body{margin:0;min-height:100%;width:100%;font-family:Arial,Helvetica,sans-serif}
+body{min-height:100vh;position:relative;isolation:isolate;overflow-x:hidden;background:#15213c;color:#fff}
+body:before{content:"";position:fixed;z-index:-2;inset:-14px;background:url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover no-repeat;filter:blur(5px);transform:scale(1.035)}
+body:after{content:"";position:fixed;z-index:-1;inset:0;background:linear-gradient(180deg,rgba(9,16,35,.12),rgba(9,16,35,.28))}
+.site-header{width:100%;margin:0 auto;line-height:0;position:relative}
+.site-header img{display:block;width:100%;height:auto}
+.nav-hit{position:absolute;display:block;top:40.5%;height:19%;border-radius:16px;z-index:2}
+.nav-hit:focus-visible{outline:3px solid #fff1a8;outline-offset:3px}
+.nav-home{left:25.5%;width:17.2%}
+.nav-buy{left:44.1%;width:17.2%}
+.nav-sell{left:62.4%;width:18.1%}
+.nav-item{left:81.7%;width:13.8%}
 @media(max-width:600px){
- .hotspot{top:40%;height:22%;border-radius:10px}
+ .nav-hit{top:40.5%;height:19%;border-radius:8px}
 }
 </style>
 </head>
 <body>
-<main class="banner" aria-label="Navigasi Seal Reunion">
- <img src="./seal-reunion-header.jpg" alt="Seal Reunion dengan logo kelinci bersayap dan empat tombol navigasi Beranda, Beli Cegel, Jual Cegel, dan Item">
- <a class="hotspot home" href="#beranda" aria-label="Beranda" title="Beranda"></a>
- <a class="hotspot buy" href="#beli-cegel" aria-label="Beli Cegel" title="Beli Cegel"></a>
- <a class="hotspot sell" href="#jual-cegel" aria-label="Jual Cegel" title="Jual Cegel"></a>
- <a class="hotspot items" href="#item" aria-label="Item" title="Item"></a>
-</main>
+<header class="site-header" aria-label="Navigasi Seal Reunion">
+ <img src="./seal-reunion-header.jpg" alt="Seal Reunion: Beranda, Beli Cegel, Jual Cegel, Item">
+ <a class="nav-hit nav-home" href="#beranda" aria-label="Beranda" title="Beranda"></a>
+ <a class="nav-hit nav-buy" href="#beli-cegel" aria-label="Beli Cegel" title="Beli Cegel"></a>
+ <a class="nav-hit nav-sell" href="#jual-cegel" aria-label="Jual Cegel" title="Jual Cegel"></a>
+ <a class="nav-hit nav-item" href="#item" aria-label="Item" title="Item"></a>
+</header>
 </body>
 </html>

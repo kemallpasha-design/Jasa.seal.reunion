@@ -25,15 +25,17 @@ button,.btn{background:#bd884c;color:white;padding:13px 20px;border:0;border-rad
 
 @media(max-width:600px){
   body{
+    background-size:100% auto,100% auto;
+    background-position:center top,center top;
     background-attachment:scroll;
-    background-position:center top;
+    background-repeat:no-repeat;
+    background-color:#100d20;
   }
 
   header{
     flex-direction:column;
     align-items:center;
-    gap:14px;
-    padding:16px 10px;
+    gap:12px;
     text-align:center;
   }
 
@@ -41,60 +43,30 @@ button,.btn{background:#bd884c;color:white;padding:13px 20px;border:0;border-rad
     display:flex;
     flex-wrap:wrap;
     justify-content:center;
-    gap:8px;
-  }
-
-  nav a{
-    margin:4px;
-    font-size:14px;
   }
 
   main{
-    width:100%;
-    padding:16px 12px;
+    padding:15px 12px;
   }
 
   .hero{
-    padding:32px 14px;
+    padding:30px 12px;
   }
 
   h1{
     font-size:27px;
-    line-height:1.2;
-  }
-
-  .hero p{
-    font-size:15px;
-    line-height:1.5;
   }
 
   .grid{
     grid-template-columns:1fr;
-    gap:12px;
   }
 
   .card{
-    padding:20px 16px;
-  }
-
-  .price{
-    font-size:27px;
-  }
-
-  input,select{
-    font-size:16px;
-  }
-
-  button{
-    width:100%;
-    padding:15px 10px;
-  }
-
-  .btn{
-    display:inline-block;
-    padding:14px 18px;
+    padding:18px;
   }
 }
+
+
 
 .small{color:#c8bfd5;font-size:13px}
 footer{text-align:center;padding:25px;color:#aaa}

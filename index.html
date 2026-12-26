@@ -1,138 +1,27 @@
-
 <!DOCTYPE html>
 <html lang="id">
 <head>
 <meta charset="UTF-8">
-<meta name="viewport" content="width=device-width,initial-scale=1">
-<title>Jasa Seal Reunion Terpercaya</title>
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Jasa Seal Reunion</title>
 <style>
 *{box-sizing:border-box}
-body{margin:0;background:linear-gradient(rgba(16,13,32,.45),rgba(16,13,32,.65)),url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover fixed no-repeat;color:white;font-family:Arial}
-
-
-header{padding:20px;background:#19152c;border-bottom:1px solid #c59b54;display:flex;justify-content:space-between;flex-wrap:wrap}
-.logo{color:#f5ca72;font-weight:bold}
-nav a{color:white;text-decoration:none;margin:8px}
-main{max-width:900px;margin:auto;padding:25px 15px}
-.hero,.card{background:#ffffff12;border:1px solid #ffffff35;border-radius:16px;padding:25px;margin-bottom:18px}
-.hero{text-align:center;padding:45px 20px}
-h1,h2{color:#f5ca72}
-h1{font-size:36px}
-.grid{display:grid;grid-template-columns:1fr 1fr;gap:15px}
-.price{font-size:30px;color:#8ff0d7;font-weight:bold}
-input,select{width:100%;padding:14px;margin:8px 0 15px;border-radius:8px;border:1px solid #746582;background:#171429;color:white}
-button,.btn{background:#bd884c;color:white;padding:13px 20px;border:0;border-radius:9px;text-decoration:none;cursor:pointer;font-weight:bold}
-
+html,body{margin:0;min-height:100%;width:100%}
+body{
+  min-height:100vh;
+  background:linear-gradient(rgba(16,13,32,.45),rgba(16,13,32,.65)),url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover fixed no-repeat;
+  background-color:#100d20;
+}
 @media(max-width:600px){
   body{
-    background-size:100% auto,100% auto;
-    background-position:center top,center top;
     background-attachment:scroll;
+    background-position:center top;
+    background-size:100% auto;
     background-repeat:no-repeat;
-    background-color:#100d20;
-  }
-
-  header{
-    flex-direction:column;
-    align-items:center;
-    gap:12px;
-    text-align:center;
-  }
-
-  nav{
-    display:flex;
-    flex-wrap:wrap;
-    justify-content:center;
-  }
-
-  main{
-    padding:15px 12px;
-  }
-
-  .hero{
-    padding:30px 12px;
-  }
-
-  h1{
-    font-size:27px;
-  }
-
-  .grid{
-    grid-template-columns:1fr;
-  }
-
-  .card{
-    padding:18px;
   }
 }
-
-
-
-.small{color:#c8bfd5;font-size:13px}
-footer{text-align:center;padding:25px;color:#aaa}
-@media(max-width:550px){.grid{grid-template-columns:1fr}h1{font-size:30px}}
 </style>
 </head>
 <body>
-<header>
-<div class="logo">⭐ JASA SEAL REUNION</div>
-<nav><a href="#home">Beranda</a><a href="#pesan">Beli Cegel</a><a href="#kontak">Admin</a></nav>
-</header>
-<main>
-<section class="hero" id="home">
-<h1>JASA SEAL REUNION</h1>
-<p>Marketplace Jual Beli Cegel Seal Reunion Terpercaya</p>
-<p>⚔️ SERVER DURAN ⚔️</p>
-<a class="btn" href="#pesan">Mulai Transaksi</a>
-</section>
-<section class="grid">
-<div class="card"><h2>HARGA BELI</h2><div class="price">Rp1.500</div><p class="small">Per 1 juta Cegel</p></div>
-<div class="card"><h2>HARGA JUAL</h2><div class="price">Rp1.000</div><p class="small">Per 1 juta Cegel</p></div>
-</section>
-<section class="card">
-<h2>STOK CE GEL</h2>
-<div class="price" id="stock">Menunggu data</div>
-<p class="small">Stok Server Duran</p>
-</section>
-<section class="card" id="pesan">
-<h2>KALKULATOR CE GEL</h2>
-<label>Jenis transaksi</label>
-<select id="type" onchange="calc()">
-<option value="1500">Saya mau beli</option>
-<option value="1000">Saya mau jual</option>
-</select>
-<label>Jumlah (juta Cegel)</label>
-<input id="amount" type="number" min="1" value="100" oninput="calc()">
-<div class="result">
-<p>Perkiraan total</p>
-<h2 id="total">Rp150.000</h2>
-</div>
-<button onclick="order()">Pesan melalui WhatsApp</button>
-</section>
-<section class="card" id="kontak">
-<h2>HUBUNGI ADMIN</h2>
-<p>WhatsApp: 082297105870</p>
-<a class="btn" href="https://wa.me/6282297105870">Chat Admin</a>
-</section>
-</main>
-<footer>© 2026 Jasa Seal Reunion Terpercaya</footer>
-<script>
-function rupiah(n){return new Intl.NumberFormat("id-ID",{style:"currency",currency:"IDR",maximumFractionDigits:0}).format(n)}
-function calc(){
-let a=Number(document.getElementById("amount").value)||0;
-let p=Number(document.getElementById("type").value);
-document.getElementById("total").textContent=rupiah(a*p);
-}
-function order(){
-let a=Number(document.getElementById("amount").value);
-if(!Number.isSafeInteger(a)||a<1){alert("Masukkan jumlah yang benar");return}
-let p=Number(document.getElementById("type").value);
-let t=rupiah(a*p);
-let jenis=p===1500?"Beli":"Jual";
-let pesan="Halo Admin Jasa Seal Reunion, saya mau "+jenis+" Cegel Server Duran sebanyak "+a+" juta. Total perkiraan "+t+". Mohon konfirmasi.";
-window.open("https://wa.me/6282297105870?text="+encodeURIComponent(pesan),"_blank");
-}
-calc();
-</script>
 </body>
 </html>

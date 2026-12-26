@@ -3,66 +3,35 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#120d18">
+<meta name="theme-color" content="#15213c">
 <title>Seal Reunion</title>
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;width:100%;font-family:Arial,Helvetica,sans-serif}
-body{min-height:100vh;overflow-x:hidden;background:#15213c;color:#fff;position:relative}
-body:before{content:"";position:fixed;inset:0;z-index:0;background:url("./Gemini_Generated_Image_ffa794e6fc452835.jpeg") center center/cover no-repeat;filter:blur(4px);transform:scale(1.025)}
-body:after{content:"";position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(8,14,31,.12),rgba(8,14,31,.36))}
-.header-space{position:relative;z-index:1;width:100%;padding-top:clamp(70px,14vh,180px);padding-bottom:36px}
-.topbar{width:100%;min-height:154px;padding:12px 18px;display:flex;align-items:center;gap:clamp(12px,2vw,30px);background:linear-gradient(180deg,#302017 0%,#120e12 44%,#08090d 100%);border-top:5px solid #f4cf68;border-bottom:5px solid #d99a2e;box-shadow:0 0 0 3px #68431b,0 0 24px 8px rgba(255,190,55,.72),inset 0 0 20px rgba(255,211,105,.18);position:relative}
-.topbar:before,.topbar:after{content:"";position:absolute;top:-12px;bottom:-12px;width:32px;background:linear-gradient(90deg,#74451b,#ffe9a0,#9e5d19);clip-path:polygon(0 0,100% 12%,70% 50%,100% 88%,0 100%,24% 50%);filter:drop-shadow(0 0 5px #ffc34b)}
-.topbar:before{left:0}.topbar:after{right:0;transform:scaleX(-1)}
-.brand{display:flex;align-items:center;justify-content:center;flex:0 0 24%;min-width:0;position:relative;z-index:1;text-decoration:none}
-.brand svg{display:block;width:100%;max-width:470px;height:auto;overflow:visible;filter:drop-shadow(0 3px 8px rgba(255,174,36,.7))}
-.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.1vw,16px);flex:1;min-width:0;position:relative;z-index:1}
-.menu a{min-width:0;min-height:112px;display:flex;align-items:center;justify-content:center;gap:clamp(6px,1vw,14px);padding:10px 7px;border-radius:27px;text-decoration:none;color:#fff0c8;background:linear-gradient(180deg,#54391e 0%,#24160e 38%,#09090d 100%);border:4px solid #bd8431;outline:2px solid rgba(255,224,139,.28);box-shadow:inset 0 0 0 3px rgba(255,224,139,.12),0 5px 0 #563512,0 0 14px rgba(255,190,55,.4);font-weight:900;font-size:clamp(15px,2.1vw,33px);white-space:nowrap;text-shadow:0 2px 3px #000;transition:transform .18s,filter .18s}
-.menu a:hover,.menu a:focus-visible{filter:brightness(1.25);transform:translateY(-3px);outline:2px solid #ffe8a0}
-.menu svg{width:clamp(27px,3.4vw,52px);height:auto;flex:0 0 auto;filter:drop-shadow(0 2px 2px #000)}
-@media(max-width:650px){
- .header-space{padding-top:17vh;padding-bottom:20px}
- .topbar{min-height:88px;padding:7px 8px;gap:5px;border-top-width:3px;border-bottom-width:3px}
- .topbar:before,.topbar:after{width:13px;top:-7px;bottom:-7px}
- .brand{flex-basis:22%}
- .menu{gap:4px}
- .menu a{min-height:66px;flex-direction:column;gap:2px;padding:4px 1px;border-radius:11px;border-width:2px;font-size:clamp(8px,2.45vw,13px);white-space:normal;text-align:center;line-height:1.05}
- .menu svg{width:clamp(18px,5vw,26px)}
+html,body{margin:0;width:100%;min-height:100%;height:100%;overflow:hidden}
+body{min-height:100vh;min-height:100dvh;background:#15213c;position:relative}
+body:before{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:0;
+ background-image:url("./Gemini_Generated_Image_ffa794e6fc452835.jpeg");
+ background-position:center center;
+ background-size:cover;
+ background-repeat:no-repeat;
 }
-@media(max-width:360px){
- .header-space{padding-top:15vh}
- .topbar{padding-left:5px;padding-right:5px}
- .menu{gap:2px}
- .menu a{font-size:8px}
+body:after{
+ content:"";
+ position:fixed;
+ inset:0;
+ z-index:1;
+ background:linear-gradient(180deg,rgba(8,14,31,.12),rgba(8,14,31,.36));
+ pointer-events:none;
+}
+@media(max-width:650px){
+ body:before{background-position:center center;background-size:cover}
 }
 </style>
 </head>
 <body>
-<main class="header-space">
-<header class="topbar" aria-label="Navigasi Seal Reunion">
- <a class="brand" href="#beranda" aria-label="Seal Reunion">
-  <img src="./seal-reunion-logo.webp" alt="Seal Reunion Private Server" style="display:block;width:100%;max-width:470px;height:auto;filter:drop-shadow(0 3px 8px rgba(255,174,36,.7))">
- </a>
- <nav class="menu" aria-label="Menu utama">
-  <a href="#beranda">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 29L32 8l25 21" fill="none" stroke="#8e311d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 27v29h36V27L32 12z" fill="#f2d7a1" stroke="#5b351d" stroke-width="4"/><path d="M27 56V39h12v17" fill="#9a5b28" stroke="#5b351d" stroke-width="3"/><path d="M22 30h8v8h-8zm13 0h8v8h-8z" fill="#75c6df"/></svg>
-   <span>Beranda</span>
-  </a>
-  <a href="#beli-cegel">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="25" cy="14" rx="15" ry="7" fill="#ffe66b" stroke="#9b5c08" stroke-width="3"/><path d="M10 14v25c0 9 30 9 30 0V14" fill="#e99a16" stroke="#9b5c08" stroke-width="3"/><path d="M10 23c0 9 30 9 30 0M10 31c0 9 30 9 30 0" fill="none" stroke="#ffd95a" stroke-width="4"/><ellipse cx="43" cy="42" rx="14" ry="7" fill="#ffe66b" stroke="#9b5c08" stroke-width="3"/><path d="M29 42v9c0 9 28 9 28 0v-9" fill="#e99a16" stroke="#9b5c08" stroke-width="3"/></svg>
-   <span>Beli Cegel</span>
-  </a>
-  <a href="#jual-cegel">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="23" cy="14" rx="14" ry="7" fill="#ffe66b" stroke="#9b5c08" stroke-width="3"/><path d="M9 14v28c0 9 28 9 28 0V14" fill="#e99a16" stroke="#9b5c08" stroke-width="3"/><path d="M9 24c0 9 28 9 28 0M9 33c0 9 28 9 28 0" fill="none" stroke="#ffd95a" stroke-width="4"/><path d="M43 54V24m-11 11l11-12 11 12" fill="none" stroke="#48d82d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
-   <span>Jual Cegel</span>
-  </a>
-  <a href="#item">
-   <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22l24-13 24 13v32H8z" fill="#a84712" stroke="#55260d" stroke-width="4"/><path d="M8 22h48v12H8z" fill="#edaa25" stroke="#6b350d" stroke-width="3"/><path d="M19 22V14h26v8" fill="none" stroke="#ffd85c" stroke-width="4"/><rect x="27" y="31" width="10" height="13" rx="2" fill="#f9df77" stroke="#713b0e" stroke-width="3"/><path d="M32 34v7" stroke="#713b0e" stroke-width="2"/><path d="M15 22l17-9 17 9" fill="none" stroke="#ffe27a" stroke-width="3"/></svg>
-   <span>Item</span>
-  </a>
- </nav>
-</header>
-</main>
 </body>
 </html>

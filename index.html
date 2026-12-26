@@ -3,24 +3,32 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Jasa Seal Reunion</title>
+<meta name="theme-color" content="#160d18">
+<title>Seal Reunion</title>
 <style>
 *{box-sizing:border-box}
-html,body{margin:0;min-height:100%;width:100%;font-family:Arial,sans-serif}
-body{min-height:100vh;background:linear-gradient(rgba(16,13,32,.45),rgba(16,13,32,.65)),url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover fixed no-repeat;background-color:#100d20;color:#fff}
-.topbar{width:100%;min-height:88px;padding:12px 3%;display:flex;align-items:center;justify-content:space-between;gap:24px;background:rgba(15,10,22,.96);border-bottom:1px solid rgba(255,210,112,.4)}
-.brand{display:flex;align-items:center;flex:0 0 auto;text-decoration:none}
-.brand svg{display:block;width:230px;height:76px;filter:drop-shadow(0 3px 7px rgba(255,174,36,.35))}
-.menu{display:grid;grid-template-columns:repeat(4,minmax(125px,1fr));gap:10px;width:min(850px,72%)}
-.menu a{min-height:54px;display:flex;align-items:center;justify-content:center;padding:12px 18px;border-radius:12px;text-decoration:none;color:#f7e7c1;background:linear-gradient(180deg,rgba(255,220,150,.12),rgba(255,255,255,.035));border:1px solid rgba(255,211,110,.38);font-weight:700;font-size:16px;white-space:nowrap;transition:.2s ease}
-.menu a:hover,.menu a:focus{background:#d99b35;color:#201323;transform:translateY(-2px)}
-@media(max-width:700px){
- .topbar{padding:8px 10px 11px;display:flex;flex-direction:column;gap:7px}
- .brand svg{width:190px;height:62px}
- .menu{width:100%;grid-template-columns:repeat(4,minmax(105px,1fr));gap:6px;overflow-x:auto;padding-bottom:4px}
- .menu a{min-height:46px;padding:9px 6px;font-size:12px;border-radius:9px}
+html,body{margin:0;min-height:100%;width:100%;font-family:Arial,Helvetica,sans-serif}
+body{min-height:100vh;background:linear-gradient(rgba(12,10,24,.24),rgba(12,10,24,.48)),url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover fixed no-repeat;background-color:#100d20;color:#fff}
+.topbar{position:relative;width:calc(100% - 28px);max-width:1980px;min-height:150px;margin:34px auto 0;padding:13px 18px;display:flex;align-items:center;justify-content:space-between;gap:20px;background:linear-gradient(180deg,rgba(20,12,17,.97),rgba(8,7,13,.97));border:3px solid #d99b32;border-radius:24px;box-shadow:0 0 0 2px #4c2c12,0 0 18px rgba(255,190,55,.85),inset 0 0 18px rgba(255,194,66,.13)}
+.topbar:before,.topbar:after{content:"✦";position:absolute;top:50%;transform:translateY(-50%);color:#ffe58a;font-size:30px;text-shadow:0 0 12px #ffb52e}
+.topbar:before{left:8px}.topbar:after{right:8px}
+.brand{display:flex;align-items:center;justify-content:center;flex:0 0 24%;min-width:190px;text-decoration:none}
+.brand svg{display:block;width:100%;max-width:330px;height:auto;max-height:126px;filter:drop-shadow(0 3px 8px rgba(255,174,36,.5))}
+.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:12px;flex:1;min-width:0}
+.menu a{min-height:94px;display:flex;align-items:center;justify-content:center;gap:13px;padding:12px 10px;border-radius:20px;text-decoration:none;color:#fff0c8;background:linear-gradient(180deg,#3b2819 0%,#160f12 55%,#08080d 100%);border:2px solid #c58b36;box-shadow:inset 0 0 0 2px rgba(255,224,139,.13),0 4px 0 #573510,0 0 12px rgba(255,190,55,.2);font-weight:800;font-size:clamp(15px,2vw,29px);white-space:nowrap;transition:.2s ease}
+.menu a .ico{font-size:clamp(24px,3vw,43px);line-height:1;filter:drop-shadow(0 2px 2px #000)}
+.menu a:hover,.menu a:focus{background:linear-gradient(180deg,#f4c45a,#a85b16);color:#21120b;transform:translateY(-3px);box-shadow:0 0 18px #ffc85a}
+@media(max-width:760px){
  body{background-attachment:scroll;background-position:center top;background-size:auto 100vh;background-repeat:no-repeat}
+ .topbar{width:calc(100% - 16px);margin:16px auto 0;padding:9px 8px 12px;min-height:0;flex-direction:column;gap:8px;border-radius:16px}
+ .brand{min-width:0;width:58%;flex-basis:auto}
+ .brand svg{width:100%;max-height:82px}
+ .topbar:before,.topbar:after{font-size:18px}
+ .menu{width:100%;grid-template-columns:repeat(4,minmax(0,1fr));gap:5px}
+ .menu a{min-height:64px;flex-direction:column;gap:4px;padding:7px 2px;border-radius:10px;border-width:1px;font-size:clamp(10px,2.8vw,14px);white-space:normal;text-align:center;line-height:1.1}
+ .menu a .ico{font-size:clamp(19px,5.2vw,27px)}
 }
+@media(max-width:360px){.menu{gap:3px}.menu a{font-size:9px}.menu a .ico{font-size:18px}}
 </style>
 </head>
 <body>
@@ -46,10 +54,10 @@ body{min-height:100vh;background:linear-gradient(rgba(16,13,32,.45),rgba(16,13,3
   </svg>
  </a>
  <nav class="menu" aria-label="Menu utama">
-  <a href="#beranda">Beranda</a>
-  <a href="#beli-cegel">Beli Cegel</a>
-  <a href="#jual-cegel">Jual Cegel</a>
-  <a href="#item">Item</a>
+  <a href="#beranda"><span class="ico" aria-hidden="true">🏠</span><span>Beranda</span></a>
+  <a href="#beli-cegel"><span class="ico" aria-hidden="true">🪙</span><span>Beli Cegel</span></a>
+  <a href="#jual-cegel"><span class="ico" aria-hidden="true">🪙⬆️</span><span>Jual Cegel</span></a>
+  <a href="#item"><span class="ico" aria-hidden="true">🧰</span><span>Item</span></a>
  </nav>
 </header>
 </body>

@@ -3,34 +3,82 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#160d18">
+<meta name="theme-color" content="#120d18">
 <title>Seal Reunion</title>
 <style>
 *{box-sizing:border-box}
 html,body{margin:0;min-height:100%;width:100%;font-family:Arial,Helvetica,sans-serif}
-body{min-height:100vh;position:relative;isolation:isolate;overflow-x:hidden;background:#15213c;color:#fff}
-body:before{content:"";position:fixed;z-index:-2;inset:-14px;background:url('./Gemini_Generated_Image_ffa794e6fc452835.jpeg') center center/cover no-repeat;filter:blur(5px);transform:scale(1.035)}
-body:after{content:"";position:fixed;z-index:-1;inset:0;background:linear-gradient(180deg,rgba(9,16,35,.12),rgba(9,16,35,.28))}
-.site-header{width:100%;margin:0 auto;line-height:0;position:relative}
-.site-header img{display:block;width:100%;height:auto}
-.nav-hit{position:absolute;display:block;top:40.5%;height:19%;border-radius:16px;z-index:2}
-.nav-hit:focus-visible{outline:3px solid #fff1a8;outline-offset:3px}
-.nav-home{left:25.5%;width:17.2%}
-.nav-buy{left:44.1%;width:17.2%}
-.nav-sell{left:62.4%;width:18.1%}
-.nav-item{left:81.7%;width:13.8%}
-@media(max-width:600px){
- .nav-hit{top:40.5%;height:19%;border-radius:8px}
+body{min-height:100vh;overflow-x:hidden;background:#15213c;color:#fff;position:relative}
+body:before{content:"";position:fixed;inset:0;z-index:0;background:url("./Gemini_Generated_Image_ffa794e6fc452835.jpeg") center center/cover no-repeat;filter:blur(4px);transform:scale(1.025)}
+body:after{content:"";position:fixed;inset:0;z-index:0;background:linear-gradient(180deg,rgba(8,14,31,.12),rgba(8,14,31,.36))}
+.header-space{position:relative;z-index:1;width:100%;padding-top:clamp(70px,14vh,180px);padding-bottom:36px}
+.topbar{width:100%;min-height:154px;padding:12px 18px;display:flex;align-items:center;gap:clamp(12px,2vw,30px);background:linear-gradient(180deg,#302017 0%,#120e12 44%,#08090d 100%);border-top:5px solid #f4cf68;border-bottom:5px solid #d99a2e;box-shadow:0 0 0 3px #68431b,0 0 24px 8px rgba(255,190,55,.72),inset 0 0 20px rgba(255,211,105,.18);position:relative}
+.topbar:before,.topbar:after{content:"";position:absolute;top:-12px;bottom:-12px;width:32px;background:linear-gradient(90deg,#74451b,#ffe9a0,#9e5d19);clip-path:polygon(0 0,100% 12%,70% 50%,100% 88%,0 100%,24% 50%);filter:drop-shadow(0 0 5px #ffc34b)}
+.topbar:before{left:0}.topbar:after{right:0;transform:scaleX(-1)}
+.brand{display:flex;align-items:center;justify-content:center;flex:0 0 24%;min-width:0;position:relative;z-index:1;text-decoration:none}
+.brand svg{display:block;width:100%;max-width:470px;height:auto;overflow:visible;filter:drop-shadow(0 3px 8px rgba(255,174,36,.7))}
+.menu{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:clamp(6px,1.1vw,16px);flex:1;min-width:0;position:relative;z-index:1}
+.menu a{min-width:0;min-height:112px;display:flex;align-items:center;justify-content:center;gap:clamp(6px,1vw,14px);padding:10px 7px;border-radius:27px;text-decoration:none;color:#fff0c8;background:linear-gradient(180deg,#54391e 0%,#24160e 38%,#09090d 100%);border:4px solid #bd8431;outline:2px solid rgba(255,224,139,.28);box-shadow:inset 0 0 0 3px rgba(255,224,139,.12),0 5px 0 #563512,0 0 14px rgba(255,190,55,.4);font-weight:900;font-size:clamp(15px,2.1vw,33px);white-space:nowrap;text-shadow:0 2px 3px #000;transition:transform .18s,filter .18s}
+.menu a:hover,.menu a:focus-visible{filter:brightness(1.25);transform:translateY(-3px);outline:2px solid #ffe8a0}
+.menu svg{width:clamp(27px,3.4vw,52px);height:auto;flex:0 0 auto;filter:drop-shadow(0 2px 2px #000)}
+@media(max-width:650px){
+ .header-space{padding-top:17vh;padding-bottom:20px}
+ .topbar{min-height:88px;padding:7px 8px;gap:5px;border-top-width:3px;border-bottom-width:3px}
+ .topbar:before,.topbar:after{width:13px;top:-7px;bottom:-7px}
+ .brand{flex-basis:22%}
+ .menu{gap:4px}
+ .menu a{min-height:66px;flex-direction:column;gap:2px;padding:4px 1px;border-radius:11px;border-width:2px;font-size:clamp(8px,2.45vw,13px);white-space:normal;text-align:center;line-height:1.05}
+ .menu svg{width:clamp(18px,5vw,26px)}
+}
+@media(max-width:360px){
+ .header-space{padding-top:15vh}
+ .topbar{padding-left:5px;padding-right:5px}
+ .menu{gap:2px}
+ .menu a{font-size:8px}
 }
 </style>
 </head>
 <body>
-<header class="site-header" aria-label="Navigasi Seal Reunion">
- <img src="./seal-reunion-header.jpg" alt="Seal Reunion: Beranda, Beli Cegel, Jual Cegel, Item">
- <a class="nav-hit nav-home" href="#beranda" aria-label="Beranda" title="Beranda"></a>
- <a class="nav-hit nav-buy" href="#beli-cegel" aria-label="Beli Cegel" title="Beli Cegel"></a>
- <a class="nav-hit nav-sell" href="#jual-cegel" aria-label="Jual Cegel" title="Jual Cegel"></a>
- <a class="nav-hit nav-item" href="#item" aria-label="Item" title="Item"></a>
+<main class="header-space">
+<header class="topbar" aria-label="Navigasi Seal Reunion">
+ <a class="brand" href="#beranda" aria-label="Seal Reunion">
+  <svg viewBox="0 0 460 190" role="img" aria-label="Logo Seal Reunion" xmlns="http://www.w3.org/2000/svg">
+   <defs>
+    <linearGradient id="gold" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff5b6"/><stop offset=".42" stop-color="#ffc83e"/><stop offset="1" stop-color="#a65b0c"/></linearGradient>
+    <linearGradient id="letters" x1="0" y1="0" x2="1" y2="0"><stop stop-color="#ff4b2e"/><stop offset=".32" stop-color="#ffbd24"/><stop offset=".62" stop-color="#f4ee43"/><stop offset="1" stop-color="#5be34d"/></linearGradient>
+   </defs>
+   <path d="M100 79Q42 30 7 59Q34 115 112 105M360 79Q418 30 453 59Q426 115 348 105" fill="#fff" stroke="url(#gold)" stroke-width="7"/>
+   <path d="M22 61l56 33-28-1 54 22-76-15 22-13zM438 61l-56 33 28-1-54 22 76-15-22-13z" fill="#dceeff"/>
+   <path d="M107 55Q230 1 353 55L373 145Q230 180 87 145Z" fill="#211323" stroke="url(#gold)" stroke-width="9"/>
+   <path d="M193 48Q181 5 203 8Q224 10 222 53M238 53Q236 10 258 8Q280 5 267 48" fill="#fff" stroke="#d99b42" stroke-width="6"/>
+   <ellipse cx="207" cy="36" rx="4" ry="6" fill="#241324"/><ellipse cx="251" cy="36" rx="4" ry="6" fill="#241324"/>
+   <path d="M220 48q10 10 20 0" fill="none" stroke="#241324" stroke-width="4" stroke-linecap="round"/>
+   <text x="230" y="108" text-anchor="middle" font-size="75" font-weight="1000" font-family="Arial,sans-serif" fill="url(#letters)" stroke="#180d16" stroke-width="11" paint-order="stroke">Seal</text>
+   <path d="M92 112Q230 137 368 112L342 164Q230 190 118 164Z" fill="url(#gold)" stroke="#5d2b12" stroke-width="7"/>
+   <text x="230" y="157" text-anchor="middle" font-size="38" font-weight="900" letter-spacing="3" font-family="Georgia,serif" fill="#fff4c9" stroke="#693713" stroke-width="2" paint-order="stroke">REUNION</text>
+   <path d="M230 165l20 13-20 10-20-10z" fill="#58cfff" stroke="#ffe48b" stroke-width="3"/>
+   <path d="M78 35l9 18 19 3-14 13 3 19-17-10-17 10 3-19-14-13 19-3zM382 35l9 18 19 3-14 13 3 19-17-10-17 10 3-19-14-13 19-3z" fill="url(#gold)" stroke="#7a4817" stroke-width="2"/>
+  </svg>
+ </a>
+ <nav class="menu" aria-label="Menu utama">
+  <a href="#beranda">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M7 29L32 8l25 21" fill="none" stroke="#8e311d" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/><path d="M14 27v29h36V27L32 12z" fill="#f2d7a1" stroke="#5b351d" stroke-width="4"/><path d="M27 56V39h12v17" fill="#9a5b28" stroke="#5b351d" stroke-width="3"/><path d="M22 30h8v8h-8zm13 0h8v8h-8z" fill="#75c6df"/></svg>
+   <span>Beranda</span>
+  </a>
+  <a href="#beli-cegel">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="25" cy="14" rx="15" ry="7" fill="#ffe66b" stroke="#9b5c08" stroke-width="3"/><path d="M10 14v25c0 9 30 9 30 0V14" fill="#e99a16" stroke="#9b5c08" stroke-width="3"/><path d="M10 23c0 9 30 9 30 0M10 31c0 9 30 9 30 0" fill="none" stroke="#ffd95a" stroke-width="4"/><ellipse cx="43" cy="42" rx="14" ry="7" fill="#ffe66b" stroke="#9b5c08" stroke-width="3"/><path d="M29 42v9c0 9 28 9 28 0v-9" fill="#e99a16" stroke="#9b5c08" stroke-width="3"/></svg>
+   <span>Beli Cegel</span>
+  </a>
+  <a href="#jual-cegel">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><ellipse cx="23" cy="14" rx="14" ry="7" fill="#ffe66b" stroke="#9b5c08" stroke-width="3"/><path d="M9 14v28c0 9 28 9 28 0V14" fill="#e99a16" stroke="#9b5c08" stroke-width="3"/><path d="M9 24c0 9 28 9 28 0M9 33c0 9 28 9 28 0" fill="none" stroke="#ffd95a" stroke-width="4"/><path d="M43 54V24m-11 11l11-12 11 12" fill="none" stroke="#48d82d" stroke-width="8" stroke-linecap="round" stroke-linejoin="round"/></svg>
+   <span>Jual Cegel</span>
+  </a>
+  <a href="#item">
+   <svg viewBox="0 0 64 64" aria-hidden="true"><path d="M8 22l24-13 24 13v32H8z" fill="#a84712" stroke="#55260d" stroke-width="4"/><path d="M8 22h48v12H8z" fill="#edaa25" stroke="#6b350d" stroke-width="3"/><path d="M19 22V14h26v8" fill="none" stroke="#ffd85c" stroke-width="4"/><rect x="27" y="31" width="10" height="13" rx="2" fill="#f9df77" stroke="#713b0e" stroke-width="3"/><path d="M32 34v7" stroke="#713b0e" stroke-width="2"/><path d="M15 22l17-9 17 9" fill="none" stroke="#ffe27a" stroke-width="3"/></svg>
+   <span>Item</span>
+  </a>
+ </nav>
 </header>
+</main>
 </body>
 </html>

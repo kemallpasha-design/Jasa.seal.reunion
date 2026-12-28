@@ -1,34 +1,47 @@
 <!DOCTYPE html>
 <html lang="id">
 <head>
-<meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1">
-<meta name="theme-color" content="#15213c"><title>Welcome Seal Online</title>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#101b35">
+<title>Welcome Seal Online</title>
 <style>
-*{box-sizing:border-box}html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
-body{min-height:100vh;min-height:100dvh;background:#15213c;color:#fff;display:flex;align-items:center;justify-content:center;padding:18px;position:relative}
-body:before{content:"";position:fixed;inset:0;background:url("./Gemini_Generated_Image_ffa794e6fc452835.jpeg") center/cover no-repeat;z-index:0}
-body:after{content:"";position:fixed;inset:0;background:linear-gradient(180deg,rgba(8,16,35,.28),rgba(8,16,35,.58));z-index:1}
-main{position:relative;z-index:2;width:min(100%,900px);aspect-ratio:1/1;max-height:calc(100dvh - 36px);display:flex;flex-direction:column;justify-content:center;gap:clamp(12px,2vw,22px);padding:clamp(12px,2.5vw,28px);margin:auto}
-header{text-align:center;flex:0 0 auto}
-.welcome-frame{position:relative;display:inline-block;padding:clamp(13px,2vw,22px) clamp(24px,5vw,54px);margin-bottom:9px;border:5px ridge #f6d27d;border-radius:38px 12px 38px 12px;background:linear-gradient(135deg,#26170f,#111d39 55%,#30190e);box-shadow:0 0 0 3px rgba(255,224,153,.32),0 10px 26px #0009,inset 0 0 20px #ffdf8a30}
-.welcome-frame:before,.welcome-frame:after{content:"✦";position:absolute;color:#ffe8a8;font-size:clamp(19px,3vw,28px);text-shadow:0 0 12px #ffc34d}
-.welcome-frame:before{left:10px;top:5px}.welcome-frame:after{right:10px;bottom:5px}
-h1{margin:0;color:#ffe29a;font-size:clamp(23px,5vw,48px);font-weight:900;letter-spacing:2px;text-transform:uppercase;text-shadow:0 2px #fff2c5,0 4px #9a4e0c,0 7px 12px #000;font-variant:small-caps}
-.subtitle{margin:0;color:#fff7dd;font-family:Arial,sans-serif;font-size:clamp(11px,1.7vw,15px);text-shadow:0 2px 5px #000}
+*{box-sizing:border-box}
+html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
+body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:16px;color:#fff;background:#101b35;position:relative;isolation:isolate}
+body:before{content:"";position:fixed;inset:0;z-index:-2;background:url("./Gemini_Generated_Image_ffa794e6fc452835.jpeg") center/cover no-repeat}
+body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(135deg,rgba(5,12,29,.52),rgba(8,18,42,.76))}
+main{width:min( min(92vw,900px), calc(100dvh - 32px));aspect-ratio:1/1;display:flex;flex-direction:column;gap:clamp(12px,2vw,20px);padding:clamp(12px,2.5vw,26px);margin:auto}
+header{text-align:center;flex:0 0 auto;padding:3px}
+.welcome-frame{position:relative;display:block;width:fit-content;max-width:100%;margin:0 auto 10px;padding:clamp(12px,2vw,20px) clamp(22px,5vw,56px);background:linear-gradient(135deg,#25170e 0%,#18294a 48%,#2a160d 100%);border:4px double #f5d68d;outline:2px solid rgba(255,222,151,.48);outline-offset:4px;box-shadow:0 8px 24px #000b,inset 0 0 22px #f8d68c30;clip-path:polygon(5% 0,95% 0,100% 18%,97% 50%,100% 82%,95% 100%,5% 100%,0 82%,3% 50%,0 18%)}
+.welcome-frame:before,.welcome-frame:after{position:absolute;color:#ffe8a8;font-size:clamp(18px,3vw,27px);text-shadow:0 0 12px #ffc34d}
+.welcome-frame:before{content:"✦";left:10px;top:5px}
+.welcome-frame:after{content:"✦";right:10px;bottom:4px}
+h1{margin:0;color:#ffe5a3;font-size:clamp(21px,4.8vw,46px);font-weight:900;letter-spacing:clamp(1px,.35vw,3px);line-height:1.1;text-transform:uppercase;font-variant:small-caps;text-shadow:0 1px #fff4d0,0 3px #a65a13,0 6px 12px #000}
+.subtitle{margin:0;color:#fff6df;font:600 clamp(10px,1.6vw,15px)/1.35 Arial,sans-serif;letter-spacing:.3px;text-shadow:0 2px 5px #000}
 .columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,18px);flex:1;min-height:0}
-.panel{position:relative;isolation:isolate;overflow:hidden;min-height:0;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:clamp(14px,2vw,24px);border:6px ridge #f0c96e;border-radius:32px 12px 32px 12px;background:#103c79 url("./seal-reunion-header.jpg") center 38%/cover no-repeat;box-shadow:0 12px 28px #0009,inset 0 0 0 3px #fff5}
-.panel:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(4,37,88,.05) 15%,rgba(3,19,48,.2) 43%,rgba(2,12,35,.94) 100%)}
-.panel:after{content:"✧  ❖  ✧";position:absolute;top:12px;left:0;right:0;text-align:center;color:#ffe9a5;font-size:clamp(18px,3vw,28px);text-shadow:0 0 12px #ffcf55}
-.panel h2{margin:0;width:100%;padding:clamp(10px,1.8vw,18px) 8px;border:3px double #ffe4a0;border-radius:14px 6px 14px 6px;background:linear-gradient(180deg,#123d79ed,#07152df5);color:#ffe09a;font-size:clamp(16px,3vw,31px);font-weight:900;letter-spacing:1px;text-transform:uppercase;text-shadow:0 2px #743b09,0 4px 8px #000;box-shadow:0 5px 14px #0009}
-.panel:last-child{border-color:#d8a6ff;background-image:url("./seal-reunion-header.jpg");background-position:70% center;filter:none}
-.panel:last-child:before{background:linear-gradient(180deg,rgba(36,0,83,.26),rgba(28,0,70,.18) 35%,rgba(16,4,42,.96) 100%),linear-gradient(90deg,rgba(63,13,119,.3),rgba(30,0,65,.55))}
-.panel:last-child h2{border-color:#edc8ff;background:linear-gradient(180deg,#64239aee,#1a0939f5);color:#f4dfff;text-shadow:0 2px #45106d,0 4px 8px #000}
-@media(max-width:600px){body{padding:10px}main{width:min(100%,calc(100dvh - 20px));max-height:none;padding:8px;gap:10px}.welcome-frame{border-radius:26px 9px 26px 9px}.columns{gap:8px}.panel{border-width:4px;border-radius:22px 8px 22px 8px;padding:10px}.panel h2{font-size:clamp(13px,3.7vw,21px);padding:9px 4px}}
+.panel{position:relative;isolation:isolate;overflow:hidden;min-width:0;min-height:0;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:clamp(10px,2vw,20px);border:5px ridge #e8c16c;border-radius:24px 8px 24px 8px;background-color:#17365e;background-image:url("./seal-reunion-header.jpg");background-size:cover;background-position:35% center;box-shadow:0 10px 24px #000a,inset 0 0 0 2px #fff5}
+.panel:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(3,19,48,.03) 10%,rgba(3,15,38,.15) 42%,rgba(2,10,28,.92) 100%)}
+.panel:after{content:"✧  ❖  ✧";position:absolute;top:10px;left:0;right:0;color:#ffe6a1;font-size:clamp(16px,2.7vw,25px);text-shadow:0 0 12px #ffcf55}
+.panel h2{width:100%;margin:0;padding:clamp(9px,1.7vw,16px) 5px;border:3px double #ffe3a0;border-radius:12px 5px 12px 5px;background:linear-gradient(180deg,rgba(19,59,111,.96),rgba(5,17,39,.98));color:#ffe4a5;font-size:clamp(14px,2.7vw,27px);line-height:1.12;font-weight:900;letter-spacing:.5px;text-transform:uppercase;text-shadow:0 2px #78400b,0 4px 8px #000;box-shadow:0 5px 14px #0009}
+.panel.coming{border-color:#d9b1f3;background-position:75% center}
+.panel.coming:before{background:linear-gradient(180deg,rgba(30,0,65,.08) 10%,rgba(25,0,55,.24) 42%,rgba(13,3,32,.94) 100%)}
+.panel.coming:after{color:#f1d6ff}
+.panel.coming h2{border-color:#edceff;background:linear-gradient(180deg,rgba(91,38,132,.97),rgba(23,7,47,.98));color:#f6e4ff;text-shadow:0 2px #4b176e,0 4px 8px #000}
+@media(max-width:520px){body{padding:10px}main{width:min(94vw,calc(100dvh - 20px));padding:9px;gap:10px}.welcome-frame{padding:11px 20px;margin-bottom:7px;border-width:3px}.panel{padding:8px;border-width:4px;border-radius:18px 6px 18px 6px}.panel h2{font-size:clamp(12px,3.2vw,18px);padding:8px 3px;letter-spacing:0}.panel:after{top:7px}}
+@media(max-width:340px){h1{font-size:19px}.columns{gap:6px}.panel h2{font-size:11px}}
 </style>
 </head>
-<body><main>
-<header><div class="welcome-frame"><h1>Welcome Seal Online</h1></div><p class="subtitle">Pilih petualanganmu dan masuki dunia Seal Online!</p></header>
+<body>
+<main>
+<header>
+<div class="welcome-frame"><h1>Welcome Seal Online</h1></div>
+<p class="subtitle">Pilih petualanganmu dan masuki dunia Seal Online!</p>
+</header>
 <section class="columns" aria-label="Pilihan halaman">
-<div class="panel"><h2>⚔ Seal Reunion ⚔</h2></div>
-<div class="panel"><h2>✦ Seal Coming Soon ✦</h2></div>
-</section></main></body></html>
+<article class="panel reunion"><h2>⚔ Seal Reunion ⚔</h2></article>
+<article class="panel coming"><h2>✦ Seal Coming Soon ✦</h2></article>
+</section>
+</main>
+</body>
+</html>

@@ -10,7 +10,7 @@
 html,body{margin:0;min-height:100%;font-family:Georgia,"Times New Roman",serif}
 body{min-height:100vh;min-height:100dvh;display:grid;place-items:center;padding:16px;color:#fff;background:#101b35;position:relative;isolation:isolate}
 body:before{content:"";position:fixed;inset:0;z-index:-2;background:url("./Gemini_Generated_Image_ffa794e6fc452835.jpeg") center/cover no-repeat}
-body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(135deg,rgba(5,12,29,.52),rgba(8,18,42,.76))}
+body:after{content:"";position:fixed;inset:0;z-index:-1;background:linear-gradient(135deg,rgba(5,12,29,.34),rgba(8,18,42,.56))}
 main{width:min( min(92vw,900px), calc(100dvh - 32px));aspect-ratio:1/1;display:flex;flex-direction:column;gap:clamp(12px,2vw,20px);padding:clamp(12px,2.5vw,26px);margin:auto}
 header{text-align:center;flex:0 0 auto;padding:3px}
 .welcome-frame{position:relative;display:block;width:fit-content;max-width:100%;margin:0 auto 10px;padding:clamp(12px,2vw,20px) clamp(22px,5vw,56px);background:linear-gradient(135deg,#25170e 0%,#18294a 48%,#2a160d 100%);border:4px double #f5d68d;outline:2px solid rgba(255,222,151,.48);outline-offset:4px;box-shadow:0 8px 24px #000b,inset 0 0 22px #f8d68c30;clip-path:polygon(5% 0,95% 0,100% 18%,97% 50%,100% 82%,95% 100%,5% 100%,0 82%,3% 50%,0 18%)}
@@ -20,12 +20,12 @@ header{text-align:center;flex:0 0 auto;padding:3px}
 h1{margin:0;color:#ffe5a3;font-size:clamp(21px,4.8vw,46px);font-weight:900;letter-spacing:clamp(1px,.35vw,3px);line-height:1.1;text-transform:uppercase;font-variant:small-caps;text-shadow:0 1px #fff4d0,0 3px #a65a13,0 6px 12px #000}
 .subtitle{margin:0;color:#fff6df;font:600 clamp(10px,1.6vw,15px)/1.35 Arial,sans-serif;letter-spacing:.3px;text-shadow:0 2px 5px #000}
 .columns{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(10px,2vw,18px);flex:1;min-height:0}
-.panel{position:relative;isolation:isolate;overflow:hidden;min-width:0;min-height:0;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:clamp(10px,2vw,20px);border:5px ridge #e8c16c;border-radius:24px 8px 24px 8px;background-color:#17365e;background-image:url("./seal-reunion-header.jpg");background-size:cover;background-position:35% center;box-shadow:0 10px 24px #000a,inset 0 0 0 2px #fff5}
-.panel:before{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(180deg,rgba(3,19,48,.03) 10%,rgba(3,15,38,.15) 42%,rgba(2,10,28,.92) 100%)}
+.panel{position:relative;isolation:isolate;overflow:hidden;min-width:0;min-height:0;display:flex;align-items:flex-end;justify-content:center;text-align:center;padding:clamp(10px,2vw,20px);border:5px ridge #e8c16c;border-radius:24px 8px 24px 8px;background:linear-gradient(145deg,rgba(17,53,91,.82),rgba(5,18,39,.94));box-shadow:0 10px 24px #000a,inset 0 0 0 2px #fff5}
+.panel:before{content:"";position:absolute;inset:0;z-index:-1;background:radial-gradient(ellipse at 50% 15%,rgba(90,160,220,.20),transparent 55%),linear-gradient(180deg,rgba(7,30,58,.16),rgba(2,10,28,.50))}
 .panel:after{content:"✧  ❖  ✧";position:absolute;top:10px;left:0;right:0;color:#ffe6a1;font-size:clamp(16px,2.7vw,25px);text-shadow:0 0 12px #ffcf55}
 .panel h2{width:100%;margin:0;padding:clamp(9px,1.7vw,16px) 5px;border:3px double #ffe3a0;border-radius:12px 5px 12px 5px;background:linear-gradient(180deg,rgba(19,59,111,.96),rgba(5,17,39,.98));color:#ffe4a5;font-size:clamp(14px,2.7vw,27px);line-height:1.12;font-weight:900;letter-spacing:.5px;text-transform:uppercase;text-shadow:0 2px #78400b,0 4px 8px #000;box-shadow:0 5px 14px #0009}
-.panel.coming{border-color:#d9b1f3;background-position:75% center}
-.panel.coming:before{background:linear-gradient(180deg,rgba(30,0,65,.08) 10%,rgba(25,0,55,.24) 42%,rgba(13,3,32,.94) 100%)}
+.panel.coming{border-color:#d9b1f3;background-position:center}
+.panel.coming:before{background:radial-gradient(ellipse at 50% 15%,rgba(185,120,230,.18),transparent 55%),linear-gradient(180deg,rgba(34,10,64,.20),rgba(13,3,32,.55))}
 .panel.coming:after{color:#f1d6ff}
 .panel.coming h2{border-color:#edceff;background:linear-gradient(180deg,rgba(91,38,132,.97),rgba(23,7,47,.98));color:#f6e4ff;text-shadow:0 2px #4b176e,0 4px 8px #000}
 @media(max-width:520px){body{padding:10px}main{width:min(94vw,calc(100dvh - 20px));padding:9px;gap:10px}.welcome-frame{padding:11px 20px;margin-bottom:7px;border-width:3px}.panel{padding:8px;border-width:4px;border-radius:18px 6px 18px 6px}.panel h2{font-size:clamp(12px,3.2vw,18px);padding:8px 3px;letter-spacing:0}.panel:after{top:7px}}
